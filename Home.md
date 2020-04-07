@@ -27,7 +27,7 @@ Se você tem alguma dúvida em relação a instalação de bibliotecas pela IDE 
 
 Essa lib dá suporte a vários de módulos. Siga os links abaixo para aprender a utilizar cada um deles.
 
-[Aprendendo a utilizar **Sensores de Refletância**](Aprendendo a utilizar Sensores de Refletância.md)  
+[Aprendendo a utilizar **Sensores de Refletância**](https://github.com/IFRN-robotica-CM/CosmosNV2/wiki/Aprendendo-a-utilizar-Sensores-de-Reflet%C3%A2ncia)  
 [Aprendendo a utilizar **Sensores de Cor**]()  
 [Aprendendo a utilizar **Sensores de Toque**](link)  
 [Aprendendo a utilizar **Sensores de Distância**](link)  
