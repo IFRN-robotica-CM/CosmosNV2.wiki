@@ -27,7 +27,7 @@ Se você tem alguma dúvida em relação a instalação de bibliotecas pela IDE 
 
 Essa lib dá suporte a vários de módulos. Siga os links abaixo para aprender a utilizar cada um deles.
 
-[Aprendendo a utilizar **Sensores de Refletância**](Aprendendo%20a%20utilizar%20Sensores%20de%20Refletância.md)  
+[Aprendendo a utilizar **Sensores de Refletância**](Aprendendo a utilizar Sensores de Refletância.md)  
 [Aprendendo a utilizar **Sensores de Cor**]()  
 [Aprendendo a utilizar **Sensores de Toque**](link)  
 [Aprendendo a utilizar **Sensores de Distância**](link)  
